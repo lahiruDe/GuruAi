@@ -1,0 +1,8 @@
+{
+  "name": "GuruAi - Past Papers & Lessons",
+  "description": "A comprehensive educational platform for Sri Lankan students featuring past papers, video lessons, and an AI-powered study assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
